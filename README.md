@@ -1,10 +1,22 @@
 # Exp - 5 STUDENT ENROLLMENT SYSTEM
 
 # AIM:
-To develop a project Student Registration System using Rational Rose Software and to implement the software in Java.
-
+  To develop the Course Reservation and Exam Registration System using Star UML
 # SRS (Procedure):
-A Student Registration system (SRS) is a software application for educational establishments to manage student data. Student information systems provide capabilities for entering student test and other assessment scores, building student schedules, tracking student attendance, and managing many other student-related data needs in a school, college or university.
+
+# Step 1: Problem Identification
+Manual student admission and record handling are time-consuming and prone to errors. The system aims to automate student registration, course enrollment, and record management efficiently.
+
+# Step 2: Requirement Analysis
+Users: Admin, Staff, and Student.
+Main Functions: Student registration, course enrollment, fee payment, record updating, and report generation.
+Non-Functional Needs: Security, reliability, and an easy-to-use interface.
+
+# Step 3: System Design
+Draw UML diagrams: Use Case, Class, Activity, Sequence, Communication, and Package diagrams.
+Design database tables for Students, Courses, Enrollment, and Fees.
+
+# DIAGRAMS:
 
 # USER CASE DIAGRAMS:
 
